@@ -1,4 +1,4 @@
-package behavioural_patterns.memento_pattern;
+package behavioural_patterns.memento_pattern.text_editor_app;
 
 // this class is used to keep internal state of the textEditor content
 public class EditorMemento {

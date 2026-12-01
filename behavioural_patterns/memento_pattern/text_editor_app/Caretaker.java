@@ -1,4 +1,4 @@
-package behavioural_patterns.memento_pattern;
+package behavioural_patterns.memento_pattern.text_editor_app;
 
 import java.util.Stack;
 

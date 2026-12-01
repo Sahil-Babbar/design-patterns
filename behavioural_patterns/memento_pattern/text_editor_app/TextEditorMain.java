@@ -1,4 +1,4 @@
-package behavioural_patterns.memento_pattern;
+package behavioural_patterns.memento_pattern.text_editor_app;
 
 public class TextEditorMain {
     public static void main(String[] args) {
